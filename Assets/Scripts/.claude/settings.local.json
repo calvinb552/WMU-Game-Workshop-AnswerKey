@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C \"C:/Users/calvi/OneDrive/Documents/Code/Unity/Game Workshop\" status)"
+    ]
+  }
+}
